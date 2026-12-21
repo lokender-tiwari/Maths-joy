@@ -9,7 +9,7 @@ main() /*Calculating the series addition of natural numbers from value a to b*/
     scanf("%lf", &a);
     printf("Enter the end number: ");
     scanf("%lf", &b);
-    printf(" Type the value of v\n [for integer direct addition enter value '100' and for integer square addition enter value '101']\n[forany more addition type '102'] v: ");
+    printf(" Type the value of v\n [for integer direct addition enter value '100' and for integer square addition enter value '101']\n[for any more addition type '102'] v: ");
     scanf("%d", &v);
        /*Calculating for integer addition*/
     if(v == 100)   
